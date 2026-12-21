@@ -181,22 +181,26 @@ Research interests:
 
 <!-- ================= ACTIVITY GRAPH ================= -->
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=somchx&bg_color=0d1117&color=fb923c&line=fb923c&point=ffffff&hide_border=true&area=true" />
-
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=somchx&theme=github-dark&color=fb923c&line=fb923c&hide_border=true" />
 </div>
+
+
 
 
 ## 🐍 Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 
 
 ## 🤝 Let's Connect
