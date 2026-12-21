@@ -73,7 +73,7 @@ Exploring how AI agents can monitor investment claims against evidence from SEC 
 | Project | Description | Year |
 | :--- | :--- | :---: |
 | [Personal Portfolio](https://somchx-portfolio.vercel.app/) | Personal portfolio website | 2023 |
-| [ESText](https://es-text-somchx.vercel.app/Home) | Web application project | 2023 |
+| [ESText](https://estext-webapp.web.app/Home) | Web application project | 2023 |
 | [Chest X-Ray Prediction](https://colab.research.google.com/drive/1qAf_EygIP1i5MV4CKLfBWSUhUNLnfo5L?usp=sharing) | Machine learning project | 2022 |
 | [Firebox Game](https://beta.simmer.io/@somchx/firebox) | Game development project | 2022 |
 | [Rimtalay App](https://rimtalay.vercel.app#/home) | Application development project | 2021 |
