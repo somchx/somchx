@@ -189,10 +189,6 @@ Research interests:
 
 </div>
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<!--
-Uncomment after configuring the Snake GitHub Action.
 
 ## 🐍 Contribution Snake
 
@@ -201,9 +197,7 @@ Uncomment after configuring the Snake GitHub Action.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/somchx/somchx/output/github-contribution-grid-snake.svg" />
 </picture>
--->
 
-<!-- ================= CONNECT ================= -->
 
 ## 🤝 Let's Connect
 
