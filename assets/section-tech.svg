@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 46" width="980" height="46" role="img" aria-label="TECHNOLOGY MATRIX — TECH STACK"><title>TECHNOLOGY MATRIX — TECH STACK</title><defs>
+    <linearGradient id="base" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0c2333"/><stop offset=".53" stop-color="#080c19"/><stop offset="1" stop-color="#211736"/></linearGradient>
+    <radialGradient id="planet" cx=".32" cy=".27" r=".75"><stop stop-color="#c0b5ff"/><stop offset=".27" stop-color="#8676d5"/><stop offset=".65" stop-color="#3c306b"/><stop offset="1" stop-color="#111429"/></radialGradient>
+    <radialGradient id="earth" cx=".28" cy=".25" r=".9"><stop stop-color="#a0f1ff"/><stop offset=".26" stop-color="#337baf"/><stop offset=".65" stop-color="#183654"/><stop offset="1" stop-color="#09152c"/></radialGradient>
+    <linearGradient id="energy"><stop stop-color="#162235" stop-opacity="0"/><stop offset=".35" stop-color="#7764df"/><stop offset=".7" stop-color="#73e3f7"/><stop offset="1" stop-color="#a0d9ff"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#73e3f7" stop-opacity="0"/><stop offset=".5" stop-color="#73e3f7" stop-opacity=".9"/><stop offset="1" stop-color="#73e3f7" stop-opacity="0"/></linearGradient>
+    <radialGradient id="neb"><stop stop-color="#5840bf" stop-opacity=".37"/><stop offset="1" stop-color="#5840bf" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#7ce7ff" stroke-opacity=".07" fill="none"/></pattern>
+    <style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+    </defs><rect x="0" y="0" width="980" height="46" rx="5" fill="#0d1525" stroke="none" /><rect x="0" y="0" width="3" height="46" rx="1" fill="#73e3f7" stroke="none" /><text x="18" y="29" fill="#73e3f7" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0.85">04 / TECHNOLOGY MATRIX — TECH STACK</text><path d="M12 45 L968 45" stroke="#30435b" fill="none" /></svg>
