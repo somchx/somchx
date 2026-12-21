@@ -1,5 +1,4 @@
-![somchx](https://github.com/somchx/somchx/assets/90122247/9cb1e8ca-17b6-4cc8-964d-965c5b41feeb)
-
+<!-- ![somchx](https://github.com/somchx/somchx/assets/90122247/9cb1e8ca-17b6-4cc8-964d-965c5b41feeb) -->
 
 <!-- ================= HEADER ================= -->
 
